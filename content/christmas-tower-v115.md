@@ -326,7 +326,9 @@ Warmth came over me like a blanket laid across my stones, and I knew those eyes.
 
 And I knew those hands. They were small and new and curled inside the cloth, and they were the same hands that chose me out of the rock, shaped me slowly, and set every stone of me in place.
 
-The Master Stonemason was God, and God had come to be born inside the tower He built.
+The Master Stonemason was lying in my manger.
+
+He was God, and God had come to be born inside the tower He built.
 
 | **Narrator voice** |
 | --- |
