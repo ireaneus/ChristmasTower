@@ -28,13 +28,13 @@ To my beloved wife — she has always loved me the mostestes.
 | **Proverbs 18:10 (ESV)** |
 | *"The name of the LORD is a strong tower; the righteous man runs into it and is safe."* |
 
+*Micah was talking about Migdal Eder, or tower of the flock. The Bible actually records this very special tower. This same tower pictures God, in that we can run to Him and He will provide us safety.*
+
 Hello, my name is Migdal Eder, which means Tower of the Flock in Hebrew. If you went looking for me today, on the hills south of Jerusalem near the town of Bethlehem, all you would find is rocks scattered across the ground. The tower I once was is gone.
 
-But I am real, and this story is true. Jesus is real too. You can't see Him, but the Bible tells you about Him, and He is near whether you feel Him or not. In a small way, it is the same with me. You can't see my walls anymore, but the Bible still calls me by name, and it tells of the Child born in Bethlehem and the shepherds who hurried to find Him.
+But I am real, and this story is true. Jesus is real, you can't see Him, but the Bible tells you about Him, and He is near whether you believe it or not. In the same way, it is with me. You can't see my walls anymore, but the Bible still calls me by name, and it tells of the Child born in Bethlehem and the shepherds who hurried to find Him.
 
 I watched it all happen from my hill. So come and read along with me, and I will tell you how an old tower came to be known as "The Christmas Tower".
-
-*Micah was talking about Migdal Eder the Bible actually records this very special tower. This same tower pictures God, in that we can run to Him and He will provide us safety.*
 
 ---
 
