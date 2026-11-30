@@ -326,7 +326,7 @@ Warmth came over me like a blanket laid across my stones, and I knew those eyes.
 
 And I knew those hands. They were small and new and curled inside the cloth, and they were the same hands that chose me out of the rock, shaped me slowly, and set every stone of me in place.
 
-The Master Stonemason was lying in my manger.
+The Master Stonemason was God, and God had come to be born inside the tower He built.
 
 | **Narrator voice** |
 | --- |
@@ -463,6 +463,7 @@ A sick man sat by himself at the edge of the road. He had leprosy, a sickness of
 Everyone else stepped back.
 
 The Master Stonemason walked straight over to him. He reached out His hand and touched him, and the sickness left the man, and he was made brand new.
+
 "He touched him!" a woman said.
 
 "Look at his skin! Look at his face!" said a man.
@@ -473,6 +474,8 @@ The Master Stonemason walked straight over to him. He reached out His hand and t
 
 I knew that name. An angel had given it to Him before He was born.
 
+The Master Stonemason had a name now, and the name was Jesus.
+
 | **Narrator voice** |
 | --- |
 | **Matthew 1:21 (ESV)** |
@@ -482,7 +485,7 @@ He will save His people. That day I watched it begin, right there on my road, fo
 
 ---
 
-Then Jesus turned and looked up at me. He looked at my old broken stones for a long while, the way you look at something you made with your own hands. Then He looked out at the sheep in the grass and the shepherds standing among them, and He began to teach the people.
+Then Jesus looked out at the sheep in the grass and the shepherds standing among them, and He began to teach the people.
 
 | **Narrator voice** |
 | --- |
