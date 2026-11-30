@@ -13,6 +13,12 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    # The site serves from the apex of its own domain, so links are written from the root and the
+    # canonicals name that host. Reverting these two lines puts it back on
+    # ireaneus.github.io/ChristmasTower/.
+    env:
+      SITE_ORIGIN: https://christmastowerstory.com
+      SITE_BASE: /
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7

@@ -11,7 +11,7 @@ Rows marked `asides.json` are already overridden there. Delete the key to fall b
 
 | # | Page | Renders as | Decided by | Text |
 | --- | --- | --- | --- | --- |
-| 1 | Prologue | aside | asides.json | Micah was talking about Migdal Eder the Bible actually records this very special tower. This same tower pictures God, in that we can run to Him and He will provide us safety. |
+| 1 | Prologue | aside | asides.json | Micah was talking about Migdal Eder, or tower of the flock. The Bible actually records this very special tower. This same tower pictures God, in that we can run to Him and He will provide us safety. |
 | 2 | Chapter 1 | aside | default rule | Abram, Sarai, and Jacob all got new names from the Master Stonemason. Why do you think He gives people new names? |
 | 3 | Chapter 1 | aside | asides.json | Who is the Bible talking about here? Hint, they are one and the same person. |
 | 4 | Chapter 1 | aside | default rule | Ephrath, that is Bethlehem, how many name changes are we at? Can you list them all? |

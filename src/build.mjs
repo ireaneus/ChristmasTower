@@ -1,5 +1,6 @@
 // Builds the static site in _site/ from the manuscript named in MANUSCRIPT.
-// Run with `npm run build`. SITE_BASE overrides the path prefix (default /ChristmasTower/).
+// Run with `npm run build`. SITE_BASE overrides the path prefix (default /ChristmasTower/) and
+// SITE_ORIGIN the host the canonicals and sitemap name (default the GitHub Pages one).
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -9,8 +10,8 @@ import MarkdownIt from 'markdown-it';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, '_site');
 const BASE = process.env.SITE_BASE ?? '/ChristmasTower/';
-const ORIGIN = 'https://ireaneus.github.io';
-const SITE_URL = ORIGIN + '/ChristmasTower/';
+const ORIGIN = process.env.SITE_ORIGIN ?? 'https://ireaneus.github.io';
+const SITE_URL = ORIGIN + BASE;
 const KDP_URL = 'https://www.amazon.com/dp/B0FWX3T8SM';
 const WORDS_PER_MINUTE = 150;
 const FONTS_HREF = 'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&display=swap';
