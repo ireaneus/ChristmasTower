@@ -646,6 +646,8 @@ img, svg { max-width: 100%; }
 }
 .footer-inner p { margin: 0; max-width: 720px; }
 .footer-author { color: var(--text); font-weight: 600; }
+.footer-author a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.footer-author a:hover { text-decoration-thickness: 2px; }
 .footer-links { display: flex; flex-wrap: wrap; gap: 8px 24px; align-content: flex-start; }
 .footer-links a { font-weight: 600; text-decoration: none; padding: 10px 0; }
 .footer-links a:hover { text-decoration: underline; }

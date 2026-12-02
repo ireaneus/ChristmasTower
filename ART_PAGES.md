@@ -36,7 +36,7 @@ House rules, enforced by `npm run check`: page 1 of each section has art, except
 | `ch09-2` | Chapter 9, page 2 of 2 | Then one of the shepherds began to speak, and… | `ch09-2.webp` |
 | `ch10` | Chapter 10, page 1 of 3 | Matthew 8:1-3 (ESV) When he came down from the… | `ch10.webp` |
 | `ch10-2` | Chapter 10, page 2 of 3 | Everyone else stepped back. The Master Stonemason walked straight… |  |
-| `ch10-3` | Chapter 10, page 3 of 3 | Then Jesus turned and looked up at me. He… | `ch10-3.webp` |
+| `ch10-3` | Chapter 10, page 3 of 3 | Then Jesus looked out at the sheep in the… | `ch10-3.webp` |
 | `ch11` | Chapter 11, page 1 of 4 | The seasons turned over again, and I was more… | `ch11.webp` |
 | `ch11-2` | Chapter 11, page 2 of 4 | The very stones. I was one of those stones,… | `ch11-2.webp` |
 | `ch11-3` | Chapter 11, page 3 of 4 | I learned the rest from the people who came… |  |
